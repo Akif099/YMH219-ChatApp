@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ChatIstemci/ChatIstemci.csproj" />
+  <Project Path="ChatOrtak/ChatOrtak.csproj" />
+  <Project Path="ChatSunucu/ChatSunucu.csproj" />
+</Solution>
